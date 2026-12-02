@@ -698,7 +698,7 @@
         "psgc": "031410000",
         "municipality": "Cordon",
         "province": "Isabela",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -914,7 +914,7 @@
         "psgc": "031422000",
         "municipality": "Quezon",
         "province": "Isabela",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1148,7 +1148,7 @@
         "psgc": "031435000",
         "municipality": "Santiago City",
         "province": "Isabela",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1202,7 +1202,7 @@
         "psgc": "035601000",
         "municipality": "Bayombong",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1220,7 +1220,7 @@
         "psgc": "035602000",
         "municipality": "Ambaguio",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1238,7 +1238,7 @@
         "psgc": "035603000",
         "municipality": "Aritao",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1256,7 +1256,7 @@
         "psgc": "035604000",
         "municipality": "Bagabag",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1274,7 +1274,7 @@
         "psgc": "035605000",
         "municipality": "Bambang",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1292,7 +1292,7 @@
         "psgc": "035606000",
         "municipality": "Diadi",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1310,7 +1310,7 @@
         "psgc": "035607000",
         "municipality": "Dupax del Norte",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1328,7 +1328,7 @@
         "psgc": "035608000",
         "municipality": "Dupax del Sur",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1346,7 +1346,7 @@
         "psgc": "035609000",
         "municipality": "Kasibu",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1364,7 +1364,7 @@
         "psgc": "035610000",
         "municipality": "Kayapa",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 2,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1382,7 +1382,7 @@
         "psgc": "035611000",
         "municipality": "Quezon",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1400,7 +1400,7 @@
         "psgc": "035612000",
         "municipality": "Santa Fe",
         "province": "Nueva Vizcaya",
-        "cdd": 0,
+        "cdd": 1,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1418,7 +1418,7 @@
         "psgc": "035613000",
         "municipality": "Solano",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1436,7 +1436,7 @@
         "psgc": "035614000",
         "municipality": "Villaverde",
         "province": "Nueva Vizcaya",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1454,7 +1454,7 @@
         "psgc": "035615000",
         "municipality": "Alfonso Castaneda",
         "province": "Nueva Vizcaya",
-        "cdd": 0,
+        "cdd": 1,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1472,7 +1472,7 @@
         "psgc": "067001000",
         "municipality": "Cabarroguis",
         "province": "Quirino",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1508,7 +1508,7 @@
         "psgc": "067003000",
         "municipality": "Diffun",
         "province": "Quirino",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
@@ -1562,7 +1562,7 @@
         "psgc": "067006000",
         "municipality": "Saguday",
         "province": "Quirino",
-        "cdd": 1,
+        "cdd": 0,
         "drought_class": "none",
         "color": "#E8F5E9"
       }
