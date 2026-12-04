@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T21:31:03.981121",
+    "generated_at": "2026-12-04T11:03:45.981319",
     "as_of_date": "2026-12-04",
     "municipality_count": 93
   },
@@ -26,7 +26,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 28.5,
+        "up_noah_tmax_c": 29.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -35,13 +35,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 28.5,
+        "tmax_c": 29.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -49,17 +49,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 28.4,
+          "wbgt_approx": 29.4,
           "heat_class": "moderate",
           "heat_label": "Moderate Heat Stress",
           "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -446,7 +446,7 @@
         "tmean_c": 23.7,
         "humidity_pct": 82.58,
         "wind_speed_ms": 4.05,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -461,10 +461,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.68,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -799,7 +799,7 @@
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -814,10 +814,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.04,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -1226,7 +1226,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -1243,7 +1243,7 @@
         "tmean_c": 20.93,
         "humidity_pct": 95.65,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -1258,10 +1258,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -1648,7 +1648,7 @@
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -1663,10 +1663,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.09,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -2053,7 +2053,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -2068,10 +2068,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.61,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -2391,7 +2391,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 29.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -2400,13 +2400,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 29.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -2414,17 +2414,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 29.4,
+          "wbgt_approx": 28.4,
           "heat_class": "moderate",
           "heat_label": "Moderate Heat Stress",
           "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -2761,7 +2761,7 @@
         "tmean_c": 23.7,
         "humidity_pct": 82.58,
         "wind_speed_ms": 4.05,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -2776,10 +2776,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.53,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -3114,7 +3114,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -3129,10 +3129,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.61,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -3556,7 +3556,7 @@
         "tmean_c": 25.52,
         "humidity_pct": 71.05,
         "wind_speed_ms": 10.41,
-        "solar_mj": null
+        "solar_mj": 5.24
       },
       "indicators": {
         "cdd": 1,
@@ -3571,10 +3571,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 3.48,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -3960,7 +3960,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -3975,10 +3975,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.73,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -4364,7 +4364,7 @@
         "tmean_c": 23.7,
         "humidity_pct": 82.58,
         "wind_speed_ms": 4.05,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -4379,10 +4379,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.64,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -4717,7 +4717,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -4732,10 +4732,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -5072,7 +5072,7 @@
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -5087,10 +5087,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -5499,7 +5499,7 @@
         "up_noah_rainfall_6h_mm": null,
         "up_noah_rainfall_12h_mm": null,
         "up_noah_rainfall_24h_mm": null,
-        "up_noah_rainfall_tomorrow_mm": 15.0,
+        "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -5516,7 +5516,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.83
       },
       "indicators": {
         "cdd": 0,
@@ -5531,10 +5531,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.8,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -5942,8 +5942,8 @@
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
-        "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_heat_index_c": 45.0,
+        "up_noah_tmax_c": 33.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 8.71,
@@ -5952,13 +5952,13 @@
         "rainfall_48h_mm": 13.22,
         "rainfall_7d_mm": 59.38,
         "rainfall_30d_mm": 124.82,
-        "tmax_c": 27.5,
-        "heat_index_c": 36.5,
+        "tmax_c": 33.5,
+        "heat_index_c": 45.0,
         "tmin_c": 22.74,
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -5966,17 +5966,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 26.9,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
-          "advisory_restrict_fieldwork": false,
-          "advisory_livestock_risk": false
+          "wbgt_approx": 32.9,
+          "heat_class": "high",
+          "heat_label": "High Heat Stress",
+          "heat_color": "#FF5722",
+          "advisory_restrict_fieldwork": true,
+          "advisory_livestock_risk": true
         },
-        "eto_mm": null,
+        "eto_mm": 0.41,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -6102,7 +6102,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 10.0
+        "municipal_risk_score": 25.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -6402,7 +6402,7 @@
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -6417,10 +6417,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -6792,7 +6792,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 8.71,
@@ -6801,13 +6801,13 @@
         "rainfall_48h_mm": 13.22,
         "rainfall_7d_mm": 59.38,
         "rainfall_30d_mm": 124.82,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.74,
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -6815,17 +6815,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 26.9,
+          "wbgt_approx": 27.9,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -7195,7 +7195,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -7212,7 +7212,7 @@
         "tmean_c": 20.93,
         "humidity_pct": 95.65,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -7227,10 +7227,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -7567,7 +7567,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -7582,10 +7582,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -7955,7 +7955,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -7972,7 +7972,7 @@
         "tmean_c": 20.93,
         "humidity_pct": 95.65,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -7987,10 +7987,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -8360,7 +8360,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -8377,7 +8377,7 @@
         "tmean_c": 20.93,
         "humidity_pct": 95.65,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -8392,10 +8392,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -8821,7 +8821,7 @@
         "tmean_c": 23.7,
         "humidity_pct": 82.58,
         "wind_speed_ms": 4.05,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -8836,10 +8836,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.68,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -9208,7 +9208,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -9225,7 +9225,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.83
       },
       "indicators": {
         "cdd": 0,
@@ -9240,10 +9240,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.8,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -9579,7 +9579,7 @@
         "tmean_c": 23.7,
         "humidity_pct": 82.58,
         "wind_speed_ms": 4.05,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -9594,10 +9594,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.53,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -9932,7 +9932,7 @@
         "tmean_c": 25.26,
         "humidity_pct": 79.25,
         "wind_speed_ms": 6.79,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -9947,10 +9947,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.61,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -10374,7 +10374,7 @@
         "tmean_c": 23.43,
         "humidity_pct": 89.73,
         "wind_speed_ms": 2.39,
-        "solar_mj": null
+        "solar_mj": 4.33
       },
       "indicators": {
         "cdd": 0,
@@ -10389,10 +10389,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -10779,7 +10779,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -10794,10 +10794,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -11206,7 +11206,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": null,
+        "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
@@ -11223,7 +11223,7 @@
         "tmean_c": 20.93,
         "humidity_pct": 95.65,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -11238,10 +11238,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -11563,7 +11563,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 9.62,
@@ -11572,13 +11572,13 @@
         "rainfall_48h_mm": 11.47,
         "rainfall_7d_mm": 38.46,
         "rainfall_30d_mm": 95.55,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.29,
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -11586,17 +11586,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.2,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.2,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -11693,7 +11693,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 2.0
+        "municipal_risk_score": 7.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -11983,7 +11983,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -11998,10 +11998,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -12427,7 +12427,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -12442,10 +12442,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -12856,7 +12856,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 21.64,
@@ -12865,13 +12865,13 @@
         "rainfall_48h_mm": 24.96,
         "rainfall_7d_mm": 67.49,
         "rainfall_30d_mm": 145.12,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.71,
         "tmean_c": 20.5,
         "humidity_pct": 96.22,
         "wind_speed_ms": 1.79,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -12879,17 +12879,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.6,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.6,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.01,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -13015,7 +13015,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 23.0
+        "municipal_risk_score": 28.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -13300,7 +13300,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 30.0,
-        "up_noah_tmax_c": 25.5,
+        "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 9.62,
@@ -13309,13 +13309,13 @@
         "rainfall_48h_mm": 11.47,
         "rainfall_7d_mm": 38.46,
         "rainfall_30d_mm": 95.55,
-        "tmax_c": 25.5,
+        "tmax_c": 27.5,
         "heat_index_c": 30.0,
         "tmin_c": 22.29,
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -13323,17 +13323,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 25.2,
+          "wbgt_approx": 27.2,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.62,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -13759,7 +13759,7 @@
         "tmean_c": 25.59,
         "humidity_pct": 85.45,
         "wind_speed_ms": 6.5,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -13774,10 +13774,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.82,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -14203,7 +14203,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -14218,10 +14218,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -14647,7 +14647,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -14662,10 +14662,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -15091,7 +15091,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -15106,10 +15106,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -15535,7 +15535,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -15550,10 +15550,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -15964,7 +15964,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 23.5,
-        "up_noah_tmax_c": 21.5,
+        "up_noah_tmax_c": 22.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -15973,13 +15973,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 21.5,
+        "tmax_c": 22.5,
         "heat_index_c": 23.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -15987,17 +15987,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 21.4,
+          "wbgt_approx": 22.4,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.34,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -16423,7 +16423,7 @@
         "tmean_c": 25.9,
         "humidity_pct": 87.08,
         "wind_speed_ms": 5.99,
-        "solar_mj": null
+        "solar_mj": 9.71
       },
       "indicators": {
         "cdd": 0,
@@ -16438,10 +16438,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.54,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -16867,7 +16867,7 @@
         "tmean_c": 25.23,
         "humidity_pct": 88.61,
         "wind_speed_ms": 5.6,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -16882,10 +16882,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -17272,7 +17272,7 @@
         "tmean_c": 23.52,
         "humidity_pct": 92.45,
         "wind_speed_ms": 1.81,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -17287,10 +17287,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.18,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -17677,7 +17677,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -17692,10 +17692,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -18121,7 +18121,7 @@
         "tmean_c": 23.52,
         "humidity_pct": 92.45,
         "wind_speed_ms": 1.81,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -18136,10 +18136,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.12,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -18511,7 +18511,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 23.5,
-        "up_noah_tmax_c": 21.5,
+        "up_noah_tmax_c": 22.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -18520,13 +18520,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 21.5,
+        "tmax_c": 22.5,
         "heat_index_c": 23.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -18534,17 +18534,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 21.4,
+          "wbgt_approx": 22.4,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.34,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -18970,7 +18970,7 @@
         "tmean_c": 25.59,
         "humidity_pct": 85.45,
         "wind_speed_ms": 6.5,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -18985,10 +18985,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.72,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -19375,7 +19375,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -19390,10 +19390,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -19765,7 +19765,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 9.62,
@@ -19774,13 +19774,13 @@
         "rainfall_48h_mm": 11.47,
         "rainfall_7d_mm": 38.46,
         "rainfall_30d_mm": 95.55,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.29,
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -19788,17 +19788,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.2,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.2,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -19924,7 +19924,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 8.0
+        "municipal_risk_score": 13.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -20224,7 +20224,7 @@
         "tmean_c": 25.23,
         "humidity_pct": 88.61,
         "wind_speed_ms": 5.6,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -20239,10 +20239,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 1.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -20579,7 +20579,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -20594,10 +20594,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -20984,7 +20984,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -20999,10 +20999,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -21389,7 +21389,7 @@
         "tmean_c": 20.5,
         "humidity_pct": 96.22,
         "wind_speed_ms": 1.79,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -21404,10 +21404,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.01,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -21794,7 +21794,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -21809,10 +21809,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -22238,7 +22238,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -22253,10 +22253,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -22682,7 +22682,7 @@
         "tmean_c": 20.5,
         "humidity_pct": 96.22,
         "wind_speed_ms": 1.79,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -22697,10 +22697,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -22839,7 +22839,7 @@
         "date_forecast": "10/14/2026 1:43:49 PM",
         "date_range": "10/14/2026 to 10-day forecast",
         "rainfall_class": "LIGHT RAINS",
-        "weather_cover": "MOSTLY CLOUDY",
+        "weather_cover": "PARTLY CLOUDY",
         "tmax_range_c": [
           26.9,
           29.8
@@ -23072,7 +23072,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 21.64,
@@ -23081,13 +23081,13 @@
         "rainfall_48h_mm": 24.96,
         "rainfall_7d_mm": 67.49,
         "rainfall_30d_mm": 145.12,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.71,
         "tmean_c": 20.5,
         "humidity_pct": 96.22,
         "wind_speed_ms": 1.79,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -23095,17 +23095,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.6,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.6,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -23202,7 +23202,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 23.0
+        "municipal_risk_score": 28.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -23475,7 +23475,7 @@
         "up_noah_rainfall_6h_mm": 20.0,
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
-        "up_noah_rainfall_tomorrow_mm": 15.0,
+        "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 23.5,
         "up_noah_tmax_c": 22.5,
         "up_noah_record_date": "2026-12-04",
@@ -23492,7 +23492,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -23507,10 +23507,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -23921,7 +23921,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 8.04,
@@ -23930,13 +23930,13 @@
         "rainfall_48h_mm": 10.18,
         "rainfall_7d_mm": 57.85,
         "rainfall_30d_mm": 111.69,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.37,
         "tmean_c": 23.52,
         "humidity_pct": 92.45,
         "wind_speed_ms": 1.81,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -23944,17 +23944,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.2,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.2,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.17,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -24051,7 +24051,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 23.0
+        "municipal_risk_score": 28.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -24341,7 +24341,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 9.71
       },
       "indicators": {
         "cdd": 0,
@@ -24356,10 +24356,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.77,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -24785,7 +24785,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -24800,10 +24800,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -25229,7 +25229,7 @@
         "tmean_c": 23.4,
         "humidity_pct": 92.57,
         "wind_speed_ms": 1.68,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -25244,10 +25244,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.15,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -25569,7 +25569,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": 15.0,
         "up_noah_heat_index_c": 23.5,
-        "up_noah_tmax_c": 22.5,
+        "up_noah_tmax_c": 23.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -25578,13 +25578,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 22.5,
+        "tmax_c": 23.5,
         "heat_index_c": 23.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 9.01
       },
       "indicators": {
         "cdd": 0,
@@ -25592,17 +25592,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 22.4,
+          "wbgt_approx": 23.4,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.38,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -26028,7 +26028,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -26043,10 +26043,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -26433,7 +26433,7 @@
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -26448,10 +26448,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -26862,7 +26862,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 12.01,
@@ -26871,13 +26871,13 @@
         "rainfall_48h_mm": 16.13,
         "rainfall_7d_mm": 47.67,
         "rainfall_30d_mm": 113.43,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.21,
         "tmean_c": 22.81,
         "humidity_pct": 94.1,
         "wind_speed_ms": 1.48,
-        "solar_mj": null
+        "solar_mj": 5.01
       },
       "indicators": {
         "cdd": 0,
@@ -26885,17 +26885,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.4,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.4,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -26992,7 +26992,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 2.0
+        "municipal_risk_score": 7.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -27266,7 +27266,7 @@
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
-        "up_noah_heat_index_c": 30.0,
+        "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
@@ -27277,12 +27277,12 @@
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
         "tmax_c": 27.5,
-        "heat_index_c": 30.0,
+        "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -27297,10 +27297,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -27687,7 +27687,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -27702,10 +27702,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -28042,7 +28042,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -28057,10 +28057,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -28381,7 +28381,7 @@
         "up_noah_rainfall_12h_mm": 30.0,
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
-        "up_noah_heat_index_c": 30.0,
+        "up_noah_heat_index_c": 36.5,
         "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
@@ -28392,12 +28392,12 @@
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
         "tmax_c": 27.5,
-        "heat_index_c": 30.0,
+        "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -28412,10 +28412,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -28841,7 +28841,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -28856,10 +28856,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -29181,7 +29181,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 30.0,
-        "up_noah_tmax_c": 25.5,
+        "up_noah_tmax_c": 27.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -29190,13 +29190,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 25.5,
+        "tmax_c": 27.5,
         "heat_index_c": 30.0,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -29204,17 +29204,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 25.5,
+          "wbgt_approx": 27.5,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -29551,7 +29551,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -29566,10 +29566,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -29906,7 +29906,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -29921,10 +29921,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -30261,7 +30261,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -30276,10 +30276,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -30616,7 +30616,7 @@
         "tmean_c": 23.07,
         "humidity_pct": 84.65,
         "wind_speed_ms": 0.91,
-        "solar_mj": null
+        "solar_mj": 9.68
       },
       "indicators": {
         "cdd": 0,
@@ -30631,10 +30631,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.3,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -30971,7 +30971,7 @@
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -30986,10 +30986,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -31326,7 +31326,7 @@
         "tmean_c": 22.43,
         "humidity_pct": 90.23,
         "wind_speed_ms": 1.58,
-        "solar_mj": null
+        "solar_mj": 9.68
       },
       "indicators": {
         "cdd": 0,
@@ -31341,10 +31341,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.5,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -31666,7 +31666,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -31675,13 +31675,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -31689,17 +31689,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.5,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.5,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -31825,7 +31825,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 2.0
+        "municipal_risk_score": 7.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -32110,7 +32110,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 30.0,
-        "up_noah_tmax_c": 24.5,
+        "up_noah_tmax_c": 25.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -32119,13 +32119,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 24.5,
+        "tmax_c": 25.5,
         "heat_index_c": 30.0,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -32133,17 +32133,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 24.5,
+          "wbgt_approx": 25.5,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.0,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -32569,7 +32569,7 @@
         "tmean_c": 22.43,
         "humidity_pct": 90.23,
         "wind_speed_ms": 1.58,
-        "solar_mj": null
+        "solar_mj": 9.11
       },
       "indicators": {
         "cdd": 0,
@@ -32584,10 +32584,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.37,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -32726,7 +32726,7 @@
         "date_forecast": "10/14/2026 1:43:52 PM",
         "date_range": "10/14/2026 to 10-day forecast",
         "rainfall_class": "LIGHT RAINS",
-        "weather_cover": "CLOUDY",
+        "weather_cover": "PARTLY CLOUDY",
         "tmax_range_c": [
           28.4,
           31.0
@@ -32959,7 +32959,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -32968,13 +32968,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -32982,17 +32982,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.5,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.5,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -33050,7 +33050,7 @@
           "current_stages": [],
           "note": "Municipal ACAP calendar found, but no rice/corn stage is active in the current half-month period."
         },
-        "municipal_risk_score": 8.0
+        "municipal_risk_score": 13.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -33314,7 +33314,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 8.04,
@@ -33323,13 +33323,13 @@
         "rainfall_48h_mm": 10.18,
         "rainfall_7d_mm": 57.85,
         "rainfall_30d_mm": 111.69,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 22.37,
         "tmean_c": 23.52,
         "humidity_pct": 92.45,
         "wind_speed_ms": 1.81,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -33337,17 +33337,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.2,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.2,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.17,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -33444,7 +33444,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 23.0
+        "municipal_risk_score": 28.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -33486,7 +33486,7 @@
         "date_forecast": "10/14/2026 1:43:45 PM",
         "date_range": "10/14/2026 to 10-day forecast",
         "rainfall_class": "LIGHT RAINS",
-        "weather_cover": "MOSTLY CLOUDY",
+        "weather_cover": "PARTLY CLOUDY",
         "tmax_range_c": [
           28.0,
           30.2
@@ -33719,7 +33719,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -33728,13 +33728,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -33742,17 +33742,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.5,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.5,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -33849,7 +33849,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 8.0
+        "municipal_risk_score": 13.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -34139,7 +34139,7 @@
         "tmean_c": 23.52,
         "humidity_pct": 92.45,
         "wind_speed_ms": 1.81,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -34154,10 +34154,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.12,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -34529,7 +34529,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 30.0,
-        "up_noah_tmax_c": 24.5,
+        "up_noah_tmax_c": 25.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 7.24,
@@ -34538,13 +34538,13 @@
         "rainfall_48h_mm": 9.37,
         "rainfall_7d_mm": 63.38,
         "rainfall_30d_mm": 99.19,
-        "tmax_c": 24.5,
+        "tmax_c": 25.5,
         "heat_index_c": 30.0,
         "tmin_c": 24.67,
         "tmean_c": 25.73,
         "humidity_pct": 85.91,
         "wind_speed_ms": 4.17,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -34552,17 +34552,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 23.6,
+          "wbgt_approx": 24.6,
           "heat_class": "low",
           "heat_label": "Low Heat Stress",
           "heat_color": "#4CAF50",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.81,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -34973,7 +34973,7 @@
         "up_noah_rainfall_24h_mm": 50.0,
         "up_noah_rainfall_tomorrow_mm": null,
         "up_noah_heat_index_c": 36.5,
-        "up_noah_tmax_c": 27.5,
+        "up_noah_tmax_c": 28.5,
         "up_noah_record_date": "2026-12-04",
         "up_noah_method": "raster_overlay_centroid_sampling",
         "nasa_power_rainfall_24h_mm": 14.52,
@@ -34982,13 +34982,13 @@
         "rainfall_48h_mm": 15.93,
         "rainfall_7d_mm": 46.57,
         "rainfall_30d_mm": 106.54,
-        "tmax_c": 27.5,
+        "tmax_c": 28.5,
         "heat_index_c": 36.5,
         "tmin_c": 19.55,
         "tmean_c": 20.64,
         "humidity_pct": 95.18,
         "wind_speed_ms": 1.88,
-        "solar_mj": null
+        "solar_mj": 6.39
       },
       "indicators": {
         "cdd": 0,
@@ -34996,17 +34996,17 @@
         "drought_class": "none",
         "rainfall_anomaly": {},
         "heat_stress": {
-          "wbgt_approx": 27.5,
-          "heat_class": "low",
-          "heat_label": "Low Heat Stress",
-          "heat_color": "#4CAF50",
+          "wbgt_approx": 28.5,
+          "heat_class": "moderate",
+          "heat_label": "Moderate Heat Stress",
+          "heat_color": "#FF9800",
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 0.03,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -35132,7 +35132,7 @@
           ],
           "note": "Current rice/corn stages are anchored to the municipal ACAP crop calendar."
         },
-        "municipal_risk_score": 15.0
+        "municipal_risk_score": 20.0
       },
       "official_hazards": {
         "pagasa_source_date": "2026-12-04",
@@ -35432,7 +35432,7 @@
         "tmean_c": 24.67,
         "humidity_pct": 69.62,
         "wind_speed_ms": 10.49,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -35447,10 +35447,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -35836,7 +35836,7 @@
         "tmean_c": 24.16,
         "humidity_pct": 68.57,
         "wind_speed_ms": 10.66,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -35851,10 +35851,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.35,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -36190,7 +36190,7 @@
         "tmean_c": 24.67,
         "humidity_pct": 69.62,
         "wind_speed_ms": 10.49,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -36205,10 +36205,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -36594,7 +36594,7 @@
         "tmean_c": 24.67,
         "humidity_pct": 69.62,
         "wind_speed_ms": 10.49,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -36609,10 +36609,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.27,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -36998,7 +36998,7 @@
         "tmean_c": 24.67,
         "humidity_pct": 69.62,
         "wind_speed_ms": 10.49,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -37013,10 +37013,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {
@@ -37352,7 +37352,7 @@
         "tmean_c": 24.67,
         "humidity_pct": 69.62,
         "wind_speed_ms": 10.49,
-        "solar_mj": null
+        "solar_mj": 11.24
       },
       "indicators": {
         "cdd": 1,
@@ -37367,10 +37367,10 @@
           "advisory_restrict_fieldwork": false,
           "advisory_livestock_risk": false
         },
-        "eto_mm": null,
+        "eto_mm": 4.28,
         "irrigation_demand": {
-          "demand_mm": null,
-          "demand_class": "unknown",
+          "demand_mm": 0.0,
+          "demand_class": "none",
           "priority": "low"
         },
         "field_workability": {

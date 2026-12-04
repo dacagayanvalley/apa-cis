@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T21:31:04.235329",
+    "generated_at": "2026-12-04T11:03:46.184364",
     "advisory_date": "2026-12-04",
     "total_municipalities": 93,
     "municipalities_with_advisories": 93,
@@ -7249,7 +7249,7 @@
     "023116000": {
       "municipality": "Iguig",
       "province": "Cagayan",
-      "advisory_count": 13,
+      "advisory_count": 14,
       "highest_severity": "warning",
       "advisories": [
         {
@@ -7323,6 +7323,60 @@
             "sms": "DA ADVISORY: Rain risk for harvest in Iguig. Defer harvest, use mechanical dryer if available. Call MAO for help.",
             "lgu": "HARVEST ADVISORY — Iguig\nRainfall of 50.0 mm may disrupt ongoing harvest operations.\nRecommended actions:\n1. Advise farmers to assess field conditions before deploying machinery.\n2. Coordinate with RCEF mechanization pool for mobile dryer deployment.\n3. Issue tarpaulin assistance where needed.\n4. Document areas where harvest was deferred for scheduling follow-up.",
             "facebook": "🌧️ HARVEST ADVISORY — Iguig\n\nRain is affecting harvest conditions. Delay harvesting if fields are wet. Use mechanical dryers to prevent grain spoilage.\n\n📞 Contact your Municipal Agriculturist for drying support.\n#Palay #Mais #Harvest #DARFOCagayanValley"
+          }
+        },
+        {
+          "rule_id": "HEAT_HIGH",
+          "rule_name": "High Heat Stress — Restrict Fieldwork",
+          "severity": "warning",
+          "affected_crops": [
+            "all"
+          ],
+          "affected_stages": [
+            "all"
+          ],
+          "calendar_anchor": {
+            "anchored": true,
+            "source": "ACAP rice/corn cropping calendar workbooks",
+            "period": "Dec 1-15",
+            "municipality": "Iguig",
+            "province": "Cagayan",
+            "matched_current_stages": [
+              {
+                "crop": "rice",
+                "crop_label": "Rice",
+                "season": 1,
+                "calendar_stage": "seed",
+                "calendar_stage_label": "Seedling",
+                "risk_crop": "rice_irrigated",
+                "risk_stage": "seedbed",
+                "raw_stage": "seed_1"
+              },
+              {
+                "crop": "corn",
+                "crop_label": "Corn",
+                "season": 1,
+                "calendar_stage": "vegleaf",
+                "calendar_stage_label": "Vegetative / Leaf development",
+                "risk_crop": "corn_yellow",
+                "risk_stage": "vegetative",
+                "raw_stage": "vegleaf_1"
+              }
+            ],
+            "note": "Advisory is anchored to matching current ACAP rice/corn calendar stage(s)."
+          },
+          "responsible_office": "MAO + RHU",
+          "adaptation_measures": [
+            "Avoid strenuous field operations during peak heat hours.",
+            "Monitor flowering/tasseling crops for heat stress and maintain soil moisture.",
+            "Use heat-tolerant varieties in future planting where locally suitable."
+          ],
+          "adaptation_source": "CRA Compendium.pdf",
+          "texts": {
+            "bulletin": "HIGH HEAT STRESS — Iguig: Avoid prolonged field work from 10:00 AM to 2:00 PM. Ensure adequate hydration for farm workers. Monitor heat-sensitive crops (vegetables, high-value crops). Reschedule spraying and transplanting to early morning hours. Check livestock ventilation and water supply.",
+            "sms": "DA ADVISORY: High heat in Iguig. Avoid farm work 10AM-2PM. Stay hydrated.",
+            "lgu": "HEAT STRESS ADVISORY — Iguig\nHigh heat conditions: schedule farm work early morning or late afternoon.",
+            "facebook": "☀️ HEAT ADVISORY — Iguig: High heat conditions. Avoid fieldwork 10AM–2PM. #DARFOCagayanValley #HeatStress"
           }
         },
         {
@@ -60781,6 +60835,66 @@
       "lgu_da_action": "POSTHARVEST ADVISORY - Palanan\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
     },
     {
+      "psgc": "031404000",
+      "municipality": "Aurora",
+      "province": "Isabela",
+      "severity": "warning",
+      "confidence": "medium",
+      "advisory_count": 13,
+      "risk_score": 28.0,
+      "primary_advisory": "Postharvest Drying Risk",
+      "farmer_action": "DA WARNING: Drying risk in Aurora. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
+      "lgu_da_action": "POSTHARVEST ADVISORY - Aurora\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
+    },
+    {
+      "psgc": "031428000",
+      "municipality": "San Guillermo",
+      "province": "Isabela",
+      "severity": "warning",
+      "confidence": "medium",
+      "advisory_count": 13,
+      "risk_score": 28.0,
+      "primary_advisory": "Postharvest Drying Risk",
+      "farmer_action": "DA WARNING: Drying risk in San Guillermo. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
+      "lgu_da_action": "POSTHARVEST ADVISORY - San Guillermo\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
+    },
+    {
+      "psgc": "031430000",
+      "municipality": "San Manuel",
+      "province": "Isabela",
+      "severity": "warning",
+      "confidence": "medium",
+      "advisory_count": 13,
+      "risk_score": 28.0,
+      "primary_advisory": "Postharvest Drying Risk",
+      "farmer_action": "DA WARNING: Drying risk in San Manuel. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
+      "lgu_da_action": "POSTHARVEST ADVISORY - San Manuel\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
+    },
+    {
+      "psgc": "067002000",
+      "municipality": "Aglipay",
+      "province": "Quirino",
+      "severity": "warning",
+      "confidence": "medium",
+      "advisory_count": 13,
+      "risk_score": 28.0,
+      "primary_advisory": "Postharvest Drying Risk",
+      "farmer_action": "DA WARNING: Drying risk in Aglipay. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
+      "lgu_da_action": "POSTHARVEST ADVISORY - Aglipay\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
+    },
+    {
+      "psgc": "023116000",
+      "municipality": "Iguig",
+      "province": "Cagayan",
+      "severity": "warning",
+      "confidence": "medium",
+      "advisory_count": 14,
+      "risk_score": 25.0,
+      "primary_advisory": "Postharvest Drying Risk",
+      "farmer_action": "DA WARNING: Drying risk in Iguig. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
+      "lgu_da_action": "POSTHARVEST ADVISORY - Iguig\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
+    },
+    {
       "psgc": "023104000",
       "municipality": "Allacapan",
       "province": "Cagayan",
@@ -60889,18 +61003,6 @@
       "lgu_da_action": "POSTHARVEST ADVISORY - Tuao\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
     },
     {
-      "psgc": "031404000",
-      "municipality": "Aurora",
-      "province": "Isabela",
-      "severity": "warning",
-      "confidence": "medium",
-      "advisory_count": 13,
-      "risk_score": 23.0,
-      "primary_advisory": "Postharvest Drying Risk",
-      "farmer_action": "DA WARNING: Drying risk in Aurora. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
-      "lgu_da_action": "POSTHARVEST ADVISORY - Aurora\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
-    },
-    {
       "psgc": "031406000",
       "municipality": "Burgos",
       "province": "Isabela",
@@ -60923,54 +61025,6 @@
       "primary_advisory": "Postharvest Drying Risk",
       "farmer_action": "DA WARNING: Drying risk in San Agustin. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
       "lgu_da_action": "POSTHARVEST ADVISORY - San Agustin\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
-    },
-    {
-      "psgc": "031428000",
-      "municipality": "San Guillermo",
-      "province": "Isabela",
-      "severity": "warning",
-      "confidence": "medium",
-      "advisory_count": 13,
-      "risk_score": 23.0,
-      "primary_advisory": "Postharvest Drying Risk",
-      "farmer_action": "DA WARNING: Drying risk in San Guillermo. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
-      "lgu_da_action": "POSTHARVEST ADVISORY - San Guillermo\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
-    },
-    {
-      "psgc": "031430000",
-      "municipality": "San Manuel",
-      "province": "Isabela",
-      "severity": "warning",
-      "confidence": "medium",
-      "advisory_count": 13,
-      "risk_score": 23.0,
-      "primary_advisory": "Postharvest Drying Risk",
-      "farmer_action": "DA WARNING: Drying risk in San Manuel. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
-      "lgu_da_action": "POSTHARVEST ADVISORY - San Manuel\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
-    },
-    {
-      "psgc": "067002000",
-      "municipality": "Aglipay",
-      "province": "Quirino",
-      "severity": "warning",
-      "confidence": "medium",
-      "advisory_count": 13,
-      "risk_score": 23.0,
-      "primary_advisory": "Postharvest Drying Risk",
-      "farmer_action": "DA WARNING: Drying risk in Aglipay. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
-      "lgu_da_action": "POSTHARVEST ADVISORY - Aglipay\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
-    },
-    {
-      "psgc": "067004000",
-      "municipality": "Maddela",
-      "province": "Quirino",
-      "severity": "warning",
-      "confidence": "medium",
-      "advisory_count": 13,
-      "risk_score": 23.0,
-      "primary_advisory": "Postharvest Drying Risk",
-      "farmer_action": "DA WARNING: Drying risk in Maddela. Use mechanical dryer/covered storage; avoid wet grain spoilage.",
-      "lgu_da_action": "POSTHARVEST ADVISORY - Maddela\nCoordinate mobile dryers, tarpaulins, and storage support for farmers harvesting rice/corn."
     }
   ],
   "source_summary": {
