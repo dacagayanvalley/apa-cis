@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-07",
-  "fetched_at": "2026-12-07T02:49:02.083819+00:00",
-  "fetched_at_utc": "2026-12-07T02:49:02.083819+00:00",
+  "fetched_at": "2026-12-07T03:19:15.970647+00:00",
+  "fetched_at_utc": "2026-12-07T03:19:15.970647+00:00",
   "source_urls": {
     "enso": "https://www.pagasa.dost.gov.ph/climate/el-nino-la-nina/monitoring",
     "farm_weather": "https://www.pagasa.dost.gov.ph/agri-weather",
@@ -11,24 +11,23 @@
   "enso": {
     "enso_phase": "el_nino",
     "enso_strength": "strong",
-    "advisory_text": "6 December 2026 : A very strong El Niño remains present in the Tropical Pacific. Forecasts indicate that the ongoing El Niño will persist until the first quarter of 2027, with its peak expected before the end of 2026, while its associated impacts may continue through the first half of 2027. (Updated: 25 November 2026) Trunkline No.: (02)8284-0800  local 4920 and 4921",
+    "advisory_text": "7 December 2026 : A very strong El Niño remains present in the Tropical Pacific. Forecasts indicate that the ongoing El Niño will persist until the first quarter of 2027, with its peak expected before the end of 2026, while its associated impacts may continue through the first half of 2027. (Updated: 25 November 2026) Trunkline No.: (02)8284-0800  local 4920 and 4921",
     "source": "pagasa_enso_page",
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
   },
   "farm_weather": {
     "source": "pagasa_farm_weather",
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "region2_forecast": [
-      "6 December 2026",
-      "Issued at: 7:00 AM Friday, December 04, 2026",
-      "Valid until: 7:00 AM Saturday, December 05, 2026",
-      "Bicol Region, Cagayan, Isabela, Aurora, and Quezon",
+      "7 December 2026",
+      "Issued at: 7:00 AM Monday, December 07, 2026",
+      "Valid until: 7:00 AM Tuesday, December 08, 2026",
       "Cagayan, Quirino, Aparri, Casiguran, Quezon, Rizal, Romblon, Camarines Norte, Albay, Catanduanes, Sorsogon, Capiz, Catarman, Leyte, Northern Samar, Eastern Samar, Dipolog, Davao del Norte, Surigao del Norte, Surigao del Sur, and Lanao del Sur",
       "Some parts of Cagayan, Aurora, Pagasa Island, Camarines Sur, Samar, and Bukidnon",
       "(Updated as of 25 November 2026)",
       "Very Strong El Niño is currently present in the tropical Pacific and is expected to persist until the first half of 2027, potentially reaching its peak by the end of 2026."
     ],
-    "raw_text_extracted": "6 December 2026\nIssued at: 7:00 AM Friday, December 04, 2026\nValid until: 7:00 AM Saturday, December 05, 2026\nBicol Region, Cagayan, Isabela, Aurora, and Quezon\nCagayan, Quirino, Aparri, Casiguran, Quezon, Rizal, Romblon, Camarines Norte, Albay, Catanduanes, Sorsogon, Capiz, Catarman, Leyte, Northern Samar, Eastern Samar, Dipolog, Davao del Norte, Surigao del Norte, Surigao del Sur, and Lanao del Sur\nSome parts of Cagayan, Aurora, Pagasa Island, Camarines Sur, Samar, and Bukidnon\n(Updated as of 25 November 2026)\nVery Strong El Niño is currently present in the tropical Pacific and is expected to persist until the first half of 2027, potentially reaching its peak by the end of 2026.",
+    "raw_text_extracted": "7 December 2026\nIssued at: 7:00 AM Monday, December 07, 2026\nValid until: 7:00 AM Tuesday, December 08, 2026\nCagayan, Quirino, Aparri, Casiguran, Quezon, Rizal, Romblon, Camarines Norte, Albay, Catanduanes, Sorsogon, Capiz, Catarman, Leyte, Northern Samar, Eastern Samar, Dipolog, Davao del Norte, Surigao del Norte, Surigao del Sur, and Lanao del Sur\nSome parts of Cagayan, Aurora, Pagasa Island, Camarines Sur, Samar, and Bukidnon\n(Updated as of 25 November 2026)\nVery Strong El Niño is currently present in the tropical Pacific and is expected to persist until the first half of 2027, potentially reaching its peak by the end of 2026.",
     "parse_method": "static_html",
     "needs_review": true
   },
@@ -102,20 +101,12 @@
     "summary": "No active PAGASA tropical cyclone bulletin detected.",
     "as_of": "2026-12-07",
     "parse_method": "pagasa_public_html_static",
-    "fetched_at": "2026-12-07T02:49:02.083819+00:00",
-    "fetched_at_utc": "2026-12-07T02:49:02.083819+00:00",
-    "auto_fetch_interval_minutes": 30,
-    "agriculture_advisory_fetch_status": "skipped"
+    "fetched_at": "2026-12-07T03:19:15.970647+00:00",
+    "fetched_at_utc": "2026-12-07T03:19:15.970647+00:00"
   },
   "scrape_status": {
     "enso": "success",
     "farm_weather": "success",
-    "typhoon": "success",
-    "typhoon_agriculture": "skipped"
-  },
-  "severe_weather_auto_fetch": {
-    "mode": "scheduled_only",
-    "interval_minutes": 30,
-    "last_checked_utc": "2026-12-07T02:49:02.083819+00:00"
+    "typhoon": "success"
   }
 }
