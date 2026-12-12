@@ -15,11 +15,12 @@
         "municipality": "City of Tuguegarao",
         "province": "Cagayan",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -127,13 +128,11 @@
         "psgc": "023106000",
         "municipality": "Aparri",
         "province": "Cagayan",
-        "drying_class": "caution",
-        "risk_score": 2,
+        "drying_class": "suitable",
+        "risk_score": 0,
         "recommend_mechanical_drying": false,
-        "reasons": [
-          "humidity >= 85%"
-        ],
-        "color": "#FFC107"
+        "reasons": [],
+        "color": "#4CAF50"
       }
     },
     {
@@ -150,11 +149,12 @@
         "municipality": "Baggao",
         "province": "Cagayan",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -192,13 +192,11 @@
         "psgc": "023109000",
         "municipality": "Buguey",
         "province": "Cagayan",
-        "drying_class": "caution",
-        "risk_score": 2,
+        "drying_class": "suitable",
+        "risk_score": 0,
         "recommend_mechanical_drying": false,
-        "reasons": [
-          "humidity >= 85%"
-        ],
-        "color": "#FFC107"
+        "reasons": [],
+        "color": "#4CAF50"
       }
     },
     {
@@ -236,14 +234,13 @@
         "psgc": "023111000",
         "municipality": "Camalaniugan",
         "province": "Cagayan",
-        "drying_class": "unsuitable",
-        "risk_score": 5,
+        "drying_class": "high_risk",
+        "risk_score": 3,
         "recommend_mechanical_drying": true,
         "reasons": [
-          "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "rainfall >= 5 mm"
         ],
-        "color": "#B71C1C"
+        "color": "#FF5722"
       }
     },
     {
@@ -280,11 +277,12 @@
         "municipality": "Enrile",
         "province": "Cagayan",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -325,13 +323,11 @@
         "psgc": "023115000",
         "municipality": "Gonzaga",
         "province": "Cagayan",
-        "drying_class": "caution",
-        "risk_score": 2,
+        "drying_class": "suitable",
+        "risk_score": 0,
         "recommend_mechanical_drying": false,
-        "reasons": [
-          "humidity >= 85%"
-        ],
-        "color": "#FFC107"
+        "reasons": [],
+        "color": "#4CAF50"
       }
     },
     {
@@ -441,11 +437,12 @@
         "municipality": "Peñablanca",
         "province": "Cagayan",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -533,14 +530,13 @@
         "psgc": "023124000",
         "municipality": "Santa Ana",
         "province": "Cagayan",
-        "drying_class": "unsuitable",
-        "risk_score": 5,
+        "drying_class": "high_risk",
+        "risk_score": 3,
         "recommend_mechanical_drying": true,
         "reasons": [
-          "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "rainfall >= 5 mm"
         ],
-        "color": "#B71C1C"
+        "color": "#FF5722"
       }
     },
     {
@@ -576,13 +572,11 @@
         "psgc": "023126000",
         "municipality": "Santa Teresita",
         "province": "Cagayan",
-        "drying_class": "caution",
-        "risk_score": 2,
+        "drying_class": "suitable",
+        "risk_score": 0,
         "recommend_mechanical_drying": false,
-        "reasons": [
-          "humidity >= 85%"
-        ],
-        "color": "#FFC107"
+        "reasons": [],
+        "color": "#4CAF50"
       }
     },
     {
@@ -622,11 +616,12 @@
         "municipality": "Solana",
         "province": "Cagayan",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -669,11 +664,12 @@
         "municipality": "City of Ilagan",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -692,11 +688,12 @@
         "municipality": "Alicia",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -715,11 +712,12 @@
         "municipality": "Angadanan",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -762,11 +760,12 @@
         "municipality": "Benito Soliven",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -807,11 +806,12 @@
         "municipality": "Cabagan",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -830,11 +830,12 @@
         "municipality": "Cabatuan",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -853,11 +854,12 @@
         "municipality": "Cauayan City",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -900,11 +902,12 @@
         "municipality": "Delfin Albano",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -990,11 +993,12 @@
         "municipality": "Gamu",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1036,11 +1040,12 @@
         "municipality": "Luna",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1079,11 +1084,12 @@
         "municipality": "Mallig",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1102,11 +1108,12 @@
         "municipality": "Naguilian",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1171,11 +1178,12 @@
         "municipality": "Quirino",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1218,11 +1226,12 @@
         "municipality": "Reina Mercedes",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1241,11 +1250,12 @@
         "municipality": "Roxas",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1312,11 +1322,12 @@
         "municipality": "San Isidro",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1358,11 +1369,12 @@
         "municipality": "San Mariano",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1381,11 +1393,12 @@
         "municipality": "San Mateo",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1404,11 +1417,12 @@
         "municipality": "San Pablo",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1427,11 +1441,12 @@
         "municipality": "Santa Maria",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1474,11 +1489,12 @@
         "municipality": "Santo Tomas",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
@@ -1497,11 +1513,12 @@
         "municipality": "Tumauini",
         "province": "Isabela",
         "drying_class": "unsuitable",
-        "risk_score": 5,
+        "risk_score": 6,
         "recommend_mechanical_drying": true,
         "reasons": [
           "rainfall >= 5 mm",
-          "humidity >= 85%"
+          "humidity >= 85%",
+          "low wind"
         ],
         "color": "#B71C1C"
       }
