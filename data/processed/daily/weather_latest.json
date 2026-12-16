@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T16:14:04.772795",
+    "generated_at": "2026-12-16T09:49:11.300802",
     "date": "2026-12-11",
     "source": "NASA POWER (Community: AG)",
     "parameters": "PRECTOTCORR,T2M_MAX,T2M_MIN,T2M,RH2M,WS2M,ALLSKY_SFC_SW_DWN,GWETROOT,WD2M",
@@ -20,7 +20,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -35,7 +35,7 @@
       "humidity_pct": 88.33,
       "wind_speed_ms": 2.41,
       "wind_dir_deg": 94.6,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.66
     },
     {
@@ -50,7 +50,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.77
     },
     {
@@ -65,7 +65,7 @@
       "humidity_pct": 93.03,
       "wind_speed_ms": 0.81,
       "wind_dir_deg": 90.7,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.81
     },
     {
@@ -80,7 +80,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.77
     },
     {
@@ -95,7 +95,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.72
     },
     {
@@ -110,7 +110,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -125,7 +125,7 @@
       "humidity_pct": 88.33,
       "wind_speed_ms": 2.41,
       "wind_dir_deg": 94.6,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.66
     },
     {
@@ -140,7 +140,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.72
     },
     {
@@ -155,7 +155,7 @@
       "humidity_pct": 83.25,
       "wind_speed_ms": 6.45,
       "wind_dir_deg": 74.9,
-      "solar_mj": null,
+      "solar_mj": 9.59,
       "soil_moisture": 0.46
     },
     {
@@ -170,7 +170,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.72
     },
     {
@@ -185,7 +185,7 @@
       "humidity_pct": 88.33,
       "wind_speed_ms": 2.41,
       "wind_dir_deg": 94.6,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.66
     },
     {
@@ -200,7 +200,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -215,7 +215,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.77
     },
     {
@@ -230,7 +230,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.43,
       "soil_moisture": 0.72
     },
     {
@@ -245,7 +245,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.77
     },
     {
@@ -260,7 +260,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.77
     },
     {
@@ -275,7 +275,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.77
     },
     {
@@ -290,7 +290,7 @@
       "humidity_pct": 93.03,
       "wind_speed_ms": 0.81,
       "wind_dir_deg": 90.7,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.81
     },
     {
@@ -305,7 +305,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -320,7 +320,7 @@
       "humidity_pct": 93.03,
       "wind_speed_ms": 0.81,
       "wind_dir_deg": 90.7,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.81
     },
     {
@@ -335,7 +335,7 @@
       "humidity_pct": 93.03,
       "wind_speed_ms": 0.81,
       "wind_dir_deg": 90.7,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.81
     },
     {
@@ -350,7 +350,7 @@
       "humidity_pct": 88.33,
       "wind_speed_ms": 2.41,
       "wind_dir_deg": 94.6,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.66
     },
     {
@@ -365,7 +365,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.43,
       "soil_moisture": 0.72
     },
     {
@@ -380,7 +380,7 @@
       "humidity_pct": 88.33,
       "wind_speed_ms": 2.41,
       "wind_dir_deg": 94.6,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.66
     },
     {
@@ -395,7 +395,7 @@
       "humidity_pct": 86.04,
       "wind_speed_ms": 3.79,
       "wind_dir_deg": 92.4,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.72
     },
     {
@@ -410,7 +410,7 @@
       "humidity_pct": 90.2,
       "wind_speed_ms": 1.41,
       "wind_dir_deg": 96.0,
-      "solar_mj": null,
+      "solar_mj": 9.8,
       "soil_moisture": 0.77
     },
     {
@@ -425,7 +425,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -440,7 +440,7 @@
       "humidity_pct": 93.03,
       "wind_speed_ms": 0.81,
       "wind_dir_deg": 90.7,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.81
     },
     {
@@ -455,7 +455,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -470,7 +470,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -485,7 +485,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -500,7 +500,7 @@
       "humidity_pct": 93.97,
       "wind_speed_ms": 0.84,
       "wind_dir_deg": 80.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.85
     },
     {
@@ -515,7 +515,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.69
     },
     {
@@ -530,7 +530,7 @@
       "humidity_pct": 86.7,
       "wind_speed_ms": 3.05,
       "wind_dir_deg": 88.5,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.88
     },
     {
@@ -545,7 +545,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -560,7 +560,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -575,7 +575,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -590,7 +590,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -605,7 +605,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.74
     },
     {
@@ -620,7 +620,7 @@
       "humidity_pct": 87.18,
       "wind_speed_ms": 2.86,
       "wind_dir_deg": 68.0,
-      "solar_mj": null,
+      "solar_mj": 14.55,
       "soil_moisture": 0.84
     },
     {
@@ -635,7 +635,7 @@
       "humidity_pct": 88.38,
       "wind_speed_ms": 2.42,
       "wind_dir_deg": 77.2,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.88
     },
     {
@@ -650,7 +650,7 @@
       "humidity_pct": 92.68,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 56.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.77
     },
     {
@@ -665,7 +665,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -680,7 +680,7 @@
       "humidity_pct": 92.68,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 56.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.77
     },
     {
@@ -695,7 +695,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.74
     },
     {
@@ -710,7 +710,7 @@
       "humidity_pct": 86.7,
       "wind_speed_ms": 3.05,
       "wind_dir_deg": 88.5,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.88
     },
     {
@@ -725,7 +725,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -740,7 +740,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -755,7 +755,7 @@
       "humidity_pct": 88.38,
       "wind_speed_ms": 2.42,
       "wind_dir_deg": 77.2,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.88
     },
     {
@@ -770,7 +770,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -785,7 +785,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -800,7 +800,7 @@
       "humidity_pct": 93.97,
       "wind_speed_ms": 0.84,
       "wind_dir_deg": 80.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.85
     },
     {
@@ -815,7 +815,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -830,7 +830,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -845,7 +845,7 @@
       "humidity_pct": 93.97,
       "wind_speed_ms": 0.84,
       "wind_dir_deg": 80.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.85
     },
     {
@@ -860,7 +860,7 @@
       "humidity_pct": 93.97,
       "wind_speed_ms": 0.84,
       "wind_dir_deg": 80.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.85
     },
     {
@@ -875,7 +875,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -890,7 +890,7 @@
       "humidity_pct": 92.68,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 56.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.77
     },
     {
@@ -905,7 +905,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 14.55,
       "soil_moisture": 0.69
     },
     {
@@ -920,7 +920,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.69
     },
     {
@@ -935,7 +935,7 @@
       "humidity_pct": 91.86,
       "wind_speed_ms": 0.86,
       "wind_dir_deg": 77.5,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.69
     },
     {
@@ -950,7 +950,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 12.1,
       "soil_moisture": 0.74
     },
     {
@@ -965,7 +965,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -980,7 +980,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -995,7 +995,7 @@
       "humidity_pct": 92.73,
       "wind_speed_ms": 0.89,
       "wind_dir_deg": 85.3,
-      "solar_mj": null,
+      "solar_mj": 11.62,
       "soil_moisture": 0.74
     },
     {
@@ -1010,7 +1010,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1025,7 +1025,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1040,7 +1040,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1055,7 +1055,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1070,7 +1070,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1085,7 +1085,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1100,7 +1100,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1115,7 +1115,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1130,7 +1130,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1145,7 +1145,7 @@
       "humidity_pct": 83.86,
       "wind_speed_ms": 0.66,
       "wind_dir_deg": 94.8,
-      "solar_mj": null,
+      "solar_mj": 10.72,
       "soil_moisture": 0.7
     },
     {
@@ -1160,7 +1160,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1175,7 +1175,7 @@
       "humidity_pct": 91.5,
       "wind_speed_ms": 1.16,
       "wind_dir_deg": 64.9,
-      "solar_mj": null,
+      "solar_mj": 10.72,
       "soil_moisture": 0.7
     },
     {
@@ -1190,7 +1190,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1205,7 +1205,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1220,7 +1220,7 @@
       "humidity_pct": 91.5,
       "wind_speed_ms": 1.16,
       "wind_dir_deg": 64.9,
-      "solar_mj": null,
+      "solar_mj": 12.33,
       "soil_moisture": 0.7
     },
     {
@@ -1235,7 +1235,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1250,7 +1250,7 @@
       "humidity_pct": 92.68,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 56.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.77
     },
     {
@@ -1265,7 +1265,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1280,7 +1280,7 @@
       "humidity_pct": 92.68,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 56.3,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.77
     },
     {
@@ -1295,7 +1295,7 @@
       "humidity_pct": 86.58,
       "wind_speed_ms": 2.44,
       "wind_dir_deg": 39.6,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.67
     },
     {
@@ -1310,7 +1310,7 @@
       "humidity_pct": 93.39,
       "wind_speed_ms": 0.93,
       "wind_dir_deg": 72.7,
-      "solar_mj": null,
+      "solar_mj": 11.53,
       "soil_moisture": 0.84
     },
     {
@@ -1325,7 +1325,7 @@
       "humidity_pct": 81.81,
       "wind_speed_ms": 6.93,
       "wind_dir_deg": 59.0,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.51
     },
     {
@@ -1340,7 +1340,7 @@
       "humidity_pct": 81.99,
       "wind_speed_ms": 8.04,
       "wind_dir_deg": 50.3,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.5
     },
     {
@@ -1355,7 +1355,7 @@
       "humidity_pct": 81.81,
       "wind_speed_ms": 6.93,
       "wind_dir_deg": 59.0,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.51
     },
     {
@@ -1370,7 +1370,7 @@
       "humidity_pct": 81.81,
       "wind_speed_ms": 6.93,
       "wind_dir_deg": 59.0,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.51
     },
     {
@@ -1385,7 +1385,7 @@
       "humidity_pct": 81.81,
       "wind_speed_ms": 6.93,
       "wind_dir_deg": 59.0,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.51
     },
     {
@@ -1400,7 +1400,7 @@
       "humidity_pct": 81.81,
       "wind_speed_ms": 6.93,
       "wind_dir_deg": 59.0,
-      "solar_mj": null,
+      "solar_mj": 12.27,
       "soil_moisture": 0.51
     }
   ]
