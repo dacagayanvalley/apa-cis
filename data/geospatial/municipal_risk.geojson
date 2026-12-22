@@ -592,8 +592,8 @@
         "psgc": "031406000",
         "municipality": "Burgos",
         "province": "Isabela",
-        "risk_score": 8.0,
-        "color": "#4CAF50"
+        "risk_score": 16.0,
+        "color": "#FFC107"
       }
     },
     {
@@ -796,7 +796,7 @@
         "psgc": "031418000",
         "municipality": "Maconacon",
         "province": "Isabela",
-        "risk_score": 15.0,
+        "risk_score": 23.0,
         "color": "#FFC107"
       }
     },
