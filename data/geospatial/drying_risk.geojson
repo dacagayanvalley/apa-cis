@@ -38,11 +38,13 @@
         "psgc": "023102000",
         "municipality": "Abulug",
         "province": "Cagayan",
-        "drying_class": "suitable",
-        "risk_score": 0,
+        "drying_class": "caution",
+        "risk_score": 2,
         "recommend_mechanical_drying": false,
-        "reasons": [],
-        "color": "#4CAF50"
+        "reasons": [
+          "humidity >= 85%"
+        ],
+        "color": "#FFC107"
       }
     },
     {
@@ -172,11 +174,13 @@
         "psgc": "023108000",
         "municipality": "Ballesteros",
         "province": "Cagayan",
-        "drying_class": "suitable",
-        "risk_score": 0,
+        "drying_class": "caution",
+        "risk_score": 2,
         "recommend_mechanical_drying": false,
-        "reasons": [],
-        "color": "#4CAF50"
+        "reasons": [
+          "humidity >= 85%"
+        ],
+        "color": "#FFC107"
       }
     },
     {
@@ -256,11 +260,13 @@
         "psgc": "023112000",
         "municipality": "Claveria",
         "province": "Cagayan",
-        "drying_class": "suitable",
-        "risk_score": 0,
+        "drying_class": "caution",
+        "risk_score": 2,
         "recommend_mechanical_drying": false,
-        "reasons": [],
-        "color": "#4CAF50"
+        "reasons": [
+          "humidity >= 85%"
+        ],
+        "color": "#FFC107"
       }
     },
     {
@@ -508,13 +514,14 @@
         "psgc": "023123000",
         "municipality": "Sanchez-Mira",
         "province": "Cagayan",
-        "drying_class": "high_risk",
-        "risk_score": 3,
+        "drying_class": "unsuitable",
+        "risk_score": 5,
         "recommend_mechanical_drying": true,
         "reasons": [
-          "rainfall >= 5 mm"
+          "rainfall >= 5 mm",
+          "humidity >= 85%"
         ],
-        "color": "#FF5722"
+        "color": "#B71C1C"
       }
     },
     {
@@ -552,11 +559,13 @@
         "psgc": "023125000",
         "municipality": "Santa Praxedes",
         "province": "Cagayan",
-        "drying_class": "suitable",
-        "risk_score": 0,
+        "drying_class": "caution",
+        "risk_score": 2,
         "recommend_mechanical_drying": false,
-        "reasons": [],
-        "color": "#4CAF50"
+        "reasons": [
+          "humidity >= 85%"
+        ],
+        "color": "#FFC107"
       }
     },
     {
@@ -1063,13 +1072,11 @@
         "psgc": "031418000",
         "municipality": "Maconacon",
         "province": "Isabela",
-        "drying_class": "high_risk",
-        "risk_score": 3,
-        "recommend_mechanical_drying": true,
-        "reasons": [
-          "rainfall >= 5 mm"
-        ],
-        "color": "#FF5722"
+        "drying_class": "suitable",
+        "risk_score": 0,
+        "recommend_mechanical_drying": false,
+        "reasons": [],
+        "color": "#4CAF50"
       }
     },
     {
