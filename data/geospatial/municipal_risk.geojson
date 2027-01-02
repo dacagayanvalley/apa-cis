@@ -31,8 +31,8 @@
         "psgc": "023102000",
         "municipality": "Abulug",
         "province": "Cagayan",
-        "risk_score": 16.0,
-        "color": "#FFC107"
+        "risk_score": 8.0,
+        "color": "#4CAF50"
       }
     },
     {
@@ -133,8 +133,8 @@
         "psgc": "023108000",
         "municipality": "Ballesteros",
         "province": "Cagayan",
-        "risk_score": 16.0,
-        "color": "#FFC107"
+        "risk_score": 8.0,
+        "color": "#4CAF50"
       }
     },
     {
@@ -201,7 +201,7 @@
         "psgc": "023112000",
         "municipality": "Claveria",
         "province": "Cagayan",
-        "risk_score": 28.0,
+        "risk_score": 20.0,
         "color": "#FFC107"
       }
     },
@@ -388,7 +388,7 @@
         "psgc": "023123000",
         "municipality": "Sanchez-Mira",
         "province": "Cagayan",
-        "risk_score": 23.0,
+        "risk_score": 20.0,
         "color": "#FFC107"
       }
     },
@@ -422,7 +422,7 @@
         "psgc": "023125000",
         "municipality": "Santa Praxedes",
         "province": "Cagayan",
-        "risk_score": 23.0,
+        "risk_score": 15.0,
         "color": "#FFC107"
       }
     },
@@ -592,7 +592,7 @@
         "psgc": "031406000",
         "municipality": "Burgos",
         "province": "Isabela",
-        "risk_score": 16.0,
+        "risk_score": 23.0,
         "color": "#FFC107"
       }
     },
@@ -796,8 +796,8 @@
         "psgc": "031418000",
         "municipality": "Maconacon",
         "province": "Isabela",
-        "risk_score": 23.0,
-        "color": "#FFC107"
+        "risk_score": 30.0,
+        "color": "#FF9800"
       }
     },
     {
